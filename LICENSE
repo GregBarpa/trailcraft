@@ -1,0 +1,76 @@
+TRAILCRAFT — ACUERDO DE LICENCIA DE USUARIO FINAL
+Todos los derechos reservados.
+
+Titular: Greg Barpa
+Contacto: gbpvarios@gmail.com
+Año: 2026
+
+Lee este acuerdo antes de instalar o usar TrailCraft. Al instalar, ejecutar o usar el programa aceptas sus condiciones. Si no estás de acuerdo, no lo instales ni lo uses.
+
+1. OBJETO
+
+TrailCraft es un programa de escritorio para crear vídeos y contenido audiovisual a partir de material propio. Este acuerdo cubre el programa, su documentación y los materiales que lo acompañan, salvo los componentes de terceros, que se rigen por sus propias licencias (ver THIRD_PARTY_NOTICES.md).
+
+2. CONCESIÓN DE USO
+
+2.1. El titular te concede una licencia personal, mundial, no exclusiva, no transferible y gratuita (sin precio) para instalar y usar el programa en los equipos que necesites.
+
+2.2. Puedes usar el programa para crear obras propias y explotarlas, incluso con fines comerciales. Las obras que generes son tuyas. Las licencias del programa no reclaman derechos sobre tus vídeos.
+
+2.3. «Gratis» se refiere únicamente al precio. Este acuerdo no concede derechos de código abierto ni implica que el código fuente se publique.
+
+3. RESTRICCIONES
+
+Salvo que la ley aplicable lo permita de forma imperativa o que una licencia de terceros lo autorice, no puedes:
+
+3.1. Redistribuir, vender, alquilar, sublicenciar, prestar o poner a disposición de terceros el programa o versiones modificadas del mismo.
+
+3.2. Descompilar, desensamblar o aplicar ingeniería inversa al programa.
+
+3.3. Modificar, traducir o crear obras derivadas del programa y distribuirlas.
+
+3.4. Eliminar o alterar avisos de autoría, marcas o avisos de licencia.
+
+3.5. Usar el nombre o las marcas del titular para respaldar productos derivados sin permiso por escrito.
+
+4. COMPONENTES DE TERCEROS
+
+4.1. El programa incluye o utiliza componentes de terceros con licencias propias (por ejemplo, LGPL, MIT, BSD, Apache-2.0 y OFL). Sus condiciones prevalecen sobre este acuerdo en lo que les afecta.
+
+4.2. Respecto a los componentes LGPL, se facilitan sus avisos y se permite la sustitución de las bibliotecas correspondientes. La información para obtener su código fuente está en THIRD_PARTY_NOTICES.md y en la documentación de la entrega.
+
+4.3. Algunos componentes opcionales y modelos pueden tener condiciones adicionales; no se incluyen si no permiten su redistribución.
+
+5. DATOS Y PRIVACIDAD
+
+5.1. El programa guarda proyectos, archivos y configuración en tu equipo. No incluye cuentas ni telemetría.
+
+5.2. Algunas funciones opcionales usan servicios de terceros (por ejemplo, voz en la nube) y envían el texto o el audio que tú decidas usar. La comprobación de actualizaciones consulta un fichero público de versiones sin enviar datos personales.
+
+5.3. El detalle está en PRIVACY.md.
+
+6. ACTUALIZACIONES
+
+El titular puede publicar versiones nuevas cuando quiera. Las actualizaciones son voluntarias y pueden incluir cambios en el programa o en este acuerdo. No hay obligación de mantener una versión concreta.
+
+7. GARANTÍAS
+
+7.1. El programa se entrega «tal cual» y «según disponibilidad», sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin concreto y no infracción.
+
+7.2. El titular no garantiza que el programa funcione sin interrupciones ni errores, ni que los servicios de terceros sigan disponibles.
+
+8. LIMITACIÓN DE RESPONSABILIDAD
+
+En la máxima medida permitida por la ley, el titular no será responsable de daños indirectos, incidentales, especiales o consecuentes, ni de la pérdida de datos, beneficios o negocio derivados del uso o de la imposibilidad de usar el programa. Nada en este acuerdo limita los derechos que la ley reconozca de forma imperativa al consumidor.
+
+9. TERMINACIÓN
+
+Este acuerdo termina si incumples sus condiciones. Al terminar debes dejar de usar el programa y eliminar las copias que tengas. Las secciones sobre restricciones, terceros, garantías y responsabilidad sobreviven a la terminación.
+
+10. LEY APLICABLE Y JURISDICCIÓN
+
+Este acuerdo se rige por la legislación española. Cualquier controversia se someterá a los juzgados y tribunales del domicilio del titular, salvo que la ley imponga otro fuero, en particular en relaciones de consumo.
+
+11. CONTACTO
+
+Para dudas sobre este acuerdo: gbpvarios@gmail.com

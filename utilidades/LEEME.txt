@@ -1,0 +1,15 @@
+﻿TrailCraft — unir las dependencias
+
+El paquete TrailCraft-deps.zip viaja partido en la página de Releases.
+
+1. Descarga todas las partes TrailCraft-deps.zip.part1, .part2, ...
+2. Descarga también TrailCraft-deps.zip.sha256.
+3. Guarda todos los archivos en una misma carpeta.
+4. Ejecuta unir-dependencias.bat con doble clic.
+   También puedes arrastrar una parte o su carpeta sobre el .bat.
+5. Espera a que termine y comprueba que aparece «SHA-256 correcto».
+6. Instala el ZIP resultante desde el menú de mantenimiento de TrailCraft.
+
+Si Windows muestra SmartScreen, es porque el asistente no está firmado con
+un certificado comercial. Comprueba siempre que lo has descargado de la
+página oficial de Releases de TrailCraft.

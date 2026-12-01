@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrailCraft — Estudio de vídeo local para Windows</title>
+<meta name="description" content="TrailCraft reúne voz, imágenes, clips, subtítulos, música, color y entregas en un editor de vídeo de escritorio para Windows. Gratis, sin cuenta y con tus archivos en tu equipo.">
+<meta name="theme-color" content="#060a12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TrailCraft">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://GregBarpa.github.io/trailcraft/">
+<meta property="og:title" content="TrailCraft — Estudio de vídeo para Windows">
+<meta property="og:description" content="Voz, subtítulos, imagen, color y audio en una sola app para Windows. Tus archivos y el render se quedan en tu equipo; las voces en la nube son opcionales.">
+<meta property="og:image" content="https://GregBarpa.github.io/trailcraft/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TrailCraft — Estudio de vídeo para Windows">
+<meta name="twitter:description" content="Voz, subtítulos, imagen, color y audio en una sola app para Windows. Tus archivos y el render se quedan en tu equipo; las voces en la nube son opcionales.">
+<meta name="twitter:image" content="https://GregBarpa.github.io/trailcraft/assets/og.png">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="preload" href="assets/fonts/anton-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/inter-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="TrailCraft, inicio">
+      <img src="assets/owl.png" alt="" width="40" height="36">
+      <span>TrailCraft</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Principal">
+      <a href="#que-es">Qué es</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#estudios">Estudios</a>
+      <a href="#ayuda">Ayuda</a>
+      <a href="#descargar">Descarga</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="#descargar">Descargar</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ── Portada ─────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="glow glow-orange"></div>
+      <div class="glow glow-cyan"></div>
+      <div class="glow glow-violet"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Editor de vídeo de escritorio · Windows · Gratis</p>
+        <h1>El taller donde tu historia se convierte en <em>vídeo</em>.</h1>
+        <p class="lead">Voz, imágenes, clips, subtítulos, música, color y entregas en una sola app. Tus archivos y el render se quedan en tu equipo, sin cuenta ni cuotas. Si eliges una voz en la nube, solo se envía el texto.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#descargar">Descargar para Windows</a>
+          <a class="btn btn-ghost btn-lg" href="#funciones">Ver lo que hace</a>
+        </div>
+        <ul class="hero-meta">
+          <li>Sin instalador</li>
+          <li>Sin telemetría</li>
+          <li>Sin límite de proyectos</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="window-frame">
+          <div class="window-bar" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="window-title">TrailCraft — Conspiración</span>
+          </div>
+          <img src="assets/app_main.png" width="1760" height="1020" alt="Captura real de TrailCraft con la escena activa, el visor y la línea de tiempo" fetchpriority="high">
+        </div>
+        <span class="float-chip chip-a">Archivos en tu equipo</span>
+        <span class="float-chip chip-b">El previo es el render</span>
+        <p class="visual-note">Captura real de la app. Ni una pieza de marketing dentro.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <ul class="trust-strip">
+        <li><strong>Tu equipo</strong><span>Archivos y render locales</span></li>
+        <li><strong>Gratis</strong><span>Sin cuenta ni suscripción</span></li>
+        <li><strong>Windows 10 y 11</strong><span>Carpeta portable, sin instalar</span></li>
+        <li><strong>Voz opcional</strong><span>En nube solo si la eliges</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Cinta de capacidades ────────────────────────────────── -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>voz TTS</span><span>·</span><span>subtítulos por palabra</span><span>·</span><span>clips y cámara virtual</span><span>·</span><span>color con LUT</span><span>·</span><span>mesa de audio</span><span>·</span><span>SFX</span><span>·</span><span>doblaje</span><span>·</span><span>ondas</span><span>·</span><span>guitarra por DI</span><span>·</span><span>estampa</span><span>·</span><span>Shorts</span><span>·</span>
+      <span>voz TTS</span><span>·</span><span>subtítulos por palabra</span><span>·</span><span>clips y cámara virtual</span><span>·</span><span>color con LUT</span><span>·</span><span>mesa de audio</span><span>·</span><span>SFX</span><span>·</span><span>doblaje</span><span>·</span><span>ondas</span><span>·</span><span>guitarra por DI</span><span>·</span><span>estampa</span><span>·</span><span>Shorts</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ── Manifiesto ──────────────────────────────────────────── -->
+  <section class="section manifesto" id="que-es">
+    <div class="wrap">
+      <div class="section-head split">
+        <div>
+          <p class="kicker">Qué es TrailCraft</p>
+          <h2>No es otra IA que decide por ti.<br>Es el taller para que salga <em>como tú quieres</em>.</h2>
+        </div>
+        <p class="section-sub">Las herramientas de moda te prometen un vídeo con una frase. TrailCraft parte de otra idea: tú tienes el material, el criterio y la voz. Lo que falta es un sitio donde todo encaje sin pelearse con cinco programas.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="pillar-num">01</span>
+          <h3>El material se queda contigo</h3>
+          <p>Imágenes, clips, proyectos y render viven en tu equipo; no se suben para montar ni exportar. Las voces locales funcionan sin conexión. Las voces en la nube son opcionales y solo envían el texto cuando las eliges.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">02</span>
+          <h3>El previo es el render</h3>
+          <p>El visor usa el mismo motor que la entrega final. Lo que apruebas es exactamente lo que se graba.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">03</span>
+          <h3>La escena manda</h3>
+          <p>Fondo con texto, imagen animada o clip. Tres formas de contar y cero laberintos de pistas para algo simple.</p>
+        </article>
+      </div>
+      <blockquote class="pull-quote">
+        <p>“La herramienta se adapta al proyecto. No al revés.”</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ── Flujo de trabajo ────────────────────────────────────── -->
+  <section class="section steps-section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">De la idea al MP4</p>
+        <h2>Cuatro pasos. Ninguno te pide una suscripción.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Escribe y dale voz</h3>
+          <p>Pega el guion y elige motor. O trae tu voz y clona el timbre. La app coloca cada palabra en su tiempo.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>Monta el plano</h3>
+          <p>Escena a escena: imagen, clip, fondo, estilo. La duración la deciden la voz y la imagen, no un número al azar.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>Ajusta lo que se nota</h3>
+          <p>Subtítulos que caen a tiempo, color con LUT, música que se aparta de la voz, estampa en su sitio.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">04</span>
+          <h3>Entrega sin sorpresas</h3>
+          <p>MP4 H.264, MP3, audiolibro, pack de publicación o vertical para Shorts. Un clic y a publicar.</p>
+        </li>
+      </ol>
+      <div class="usecases">
+        <p class="usecase"><strong>Si escribes</strong><span>Del guion al audiolibro y al vídeo, sin salir de la misma carpeta.</span></p>
+        <p class="usecase"><strong>Si enseñas</strong><span>Subtítulos, capítulos y un MP4 que se entiende aunque se vea en el móvil.</span></p>
+        <p class="usecase"><strong>Si publicas cada semana</strong><span>Estilos de escena, atajos y un flujo que no te obliga a empezar de cero.</span></p>
+        <p class="usecase"><strong>Si doblas o adaptas</strong><span>Detecta hablantes, cambia voces y prepara la versión vertical.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Funciones ───────────────────────────────────────────── -->
+  <section class="section features-section" id="funciones">
+    <div class="wrap">
+      <div class="section-head split">
+        <div>
+          <p class="kicker">Todo lo que hay dentro</p>
+          <h2>Una caja de herramientas, no una caja negra.</h2>
+        </div>
+        <p class="section-sub">Filtra por lo que te interesa. Todo lo que aparece aquí funciona en tu equipo; las voces en la nube son opcionales.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrar funciones">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">Todas <span class="count"></span></button>
+        <button class="chip" data-filter="narrativa" aria-pressed="false">Narrativa y voz <span class="count"></span></button>
+        <button class="chip" data-filter="imagen" aria-pressed="false">Imagen <span class="count"></span></button>
+        <button class="chip" data-filter="video" aria-pressed="false">Vídeo <span class="count"></span></button>
+        <button class="chip" data-filter="texto" aria-pressed="false">Texto <span class="count"></span></button>
+        <button class="chip" data-filter="audio" aria-pressed="false">Audio <span class="count"></span></button>
+        <button class="chip" data-filter="entrega" aria-pressed="false">Entrega <span class="count"></span></button>
+        <button class="chip" data-filter="sistema" aria-pressed="false">Sistema <span class="count"></span></button>
+      </div>
+
+      <div class="feature-grid" id="feature-grid">
+
+        <article class="feature" data-cat="narrativa">
+          <h3>Voz con varios motores</h3>
+          <p>edge-tts, Piper y Kokoro en la misma app, con timbres propios por proyecto o por escena.</p>
+        </article>
+        <article class="feature" data-cat="narrativa">
+          <h3>Clonación de timbre</h3>
+          <p>Clonación fiel pesada opcional para parecerse a una referencia, pensada para ejecutarse en tu equipo.</p>
+        </article>
+        <article class="feature" data-cat="narrativa">
+          <h3>Sincronía voz-clip</h3>
+          <p>La voz manda: automático, perfecto, natural, por frase o sin sincronía. La app avisa de los desfases.</p>
+        </article>
+        <article class="feature" data-cat="narrativa">
+          <h3>Subtítulos al milímetro</h3>
+          <p>Nacen de los tiempos por palabra. Quemados o externos, con estilo proporcional y arranque ajustado.</p>
+        </article>
+        <article class="feature" data-cat="narrativa">
+          <h3>Doblaje por hablantes</h3>
+          <p>Detecta quién habla, reparte timbres y crea una escena por tramo. Fusiona o divide cuando haga falta.</p>
+        </article>
+        <article class="feature" data-cat="narrativa">
+          <h3>Videocuento con reparto</h3>
+          <p>Personajes, diálogos separados y regeneración en lote. Manual de principio a fin, sin sorpresas.</p>
+        </article>
+
+        <article class="feature" data-cat="imagen">
+          <h3>Escenas visuales</h3>
+          <p>Fondo con texto, imagen animada o clip, con cámara, look, color y texto superpuesto. Tres formas de contar sin montar un laberinto de pistas.</p>
+        </article>
+        <article class="feature" data-cat="imagen">
+          <h3>Efectos, looks y LUT</h3>
+          <p>Efectos de escena, looks y tus propias tablas .cube. El color neutro no toca ni un píxel.</p>
+        </article>
+        <article class="feature" data-cat="imagen">
+          <h3>Color y LUT</h3>
+          <p>Grado, LUT y pop en un editor compartido por escenas y estudios, con previa en vivo.</p>
+        </article>
+        <article class="feature" data-cat="imagen">
+          <h3>Estampa</h3>
+          <p>Logo o texto con rejilla, zonas, ángulo y opacidad. Del tamaño que quieras y donde quieras.</p>
+        </article>
+        <article class="feature" data-cat="imagen">
+          <h3>Estilos de escena</h3>
+          <p>Doce estilos listos para vestir escenas enteras, con favoritos y tus propios diseños guardados.</p>
+        </article>
+        <article class="feature" data-cat="imagen">
+          <h3>Estudio de imágenes</h3>
+          <p>Recorte, marcas, resolución, OCR, efectos y armonización de lotes enteros sin tocar los originales.</p>
+        </article>
+
+        <article class="feature" data-cat="video">
+          <h3>Clips con cámara virtual</h3>
+          <p>Reencuadre fijo, cover o letterbox y tres pistas de audio. Sin efectos que rompan el clip.</p>
+        </article>
+        <article class="feature" data-cat="video">
+          <h3>Estudio de vídeo</h3>
+          <p>Recorte, velocidad, encuadre, textos, look, color y audio en una cadena por tramos.</p>
+        </article>
+        <article class="feature" data-cat="video">
+          <h3>Unir vídeos</h3>
+          <p>Cola ordenada, lienzo automático, bandas sin deformar y fundidos. Cada pieza, con sus datos a la vista.</p>
+        </article>
+        <article class="feature" data-cat="video">
+          <h3>Vertical y Shorts</h3>
+          <p>El 9:16 persigue al hablante y prepara la versión corta sin rehacer el proyecto.</p>
+        </article>
+
+        <article class="feature" data-cat="texto">
+          <h3>Texto por capas</h3>
+          <p>Posición en porcentaje y estilos proporcionales al tamaño del vídeo. Se ve igual en cualquier formato.</p>
+        </article>
+        <article class="feature" data-cat="texto">
+          <h3>25 familias tipográficas</h3>
+          <p>Todas OFL, con presets, estilos guardados y ocho cinéticas sembradas para no empezar de cero.</p>
+        </article>
+        <article class="feature" data-cat="texto">
+          <h3>Estudio de texto artístico</h3>
+          <p>Tipografía, efectos y previsualización en vivo. El texto deja de ser un cartel pegado encima.</p>
+        </article>
+
+        <article class="feature" data-cat="audio">
+          <h3>Mesa de audio</h3>
+          <p>31 faders, compresor, de-esser, panorama y vúmetros con cifra. La mezcla, tomada en serio.</p>
+        </article>
+        <article class="feature" data-cat="audio">
+          <h3>Música que se aparta</h3>
+          <p>Ducking lateral, claves de entrada, fundidos y objetivo de sonoridad. La voz siempre delante.</p>
+        </article>
+        <article class="feature" data-cat="audio">
+          <h3>SFX por escena</h3>
+          <p>Banco CC0, keyframes y límite de voces. Se escuchan antes de grabar, no después del render.</p>
+        </article>
+        <article class="feature" data-cat="audio">
+          <h3>Unir y normalizar</h3>
+          <p>Desde la propia mesa, con formato, canales, nivel y duración de cada pieza a la vista.</p>
+        </article>
+        <article class="feature" data-cat="audio">
+          <h3>Estudio de ondas</h3>
+          <p>Genera tonos, ruidos y barridos. Osciloscopio, espectrógrafo y medición en vivo.</p>
+        </article>
+        <article class="feature" data-cat="audio">
+          <h3>Estudio instrumental</h3>
+          <p>Guitarra por DI en directo, cadena viva y pedalera completa. También para bajo, flauta o violín.</p>
+        </article>
+
+        <article class="feature" data-cat="entrega">
+          <h3>MP4 listo para publicar</h3>
+          <p>H.264 con faststart, del 16:9 al 9:16, 1:1, 4:5 o medidas propias. Sin capas intermedias.</p>
+        </article>
+        <article class="feature" data-cat="entrega">
+          <h3>Cuatro entregas más</h3>
+          <p>MP3, audiolibro auto-hablado, pack de publicación con miniatura y ficha, y Shorts en cola.</p>
+        </article>
+        <article class="feature" data-cat="entrega">
+          <h3>Proyectos portables</h3>
+          <p>Cada proyecto es una carpeta con sus imágenes, clips y voces. Se mueve entero a otro PC.</p>
+        </article>
+
+        <article class="feature" data-cat="sistema">
+          <h3>Sin cuenta ni telemetría</h3>
+          <p>Tus archivos y el render se quedan en tu equipo. La app no incluye cuentas, telemetría ni analítica; las voces en la nube solo envían el texto cuando las eliges.</p>
+        </article>
+        <article class="feature" data-cat="sistema">
+          <h3>Autoguardado con red</h3>
+          <p>Guardado atómico, copias automáticas y depuración verificada. Un cierre a mitad no se lleva el trabajo.</p>
+        </article>
+        <article class="feature" data-cat="sistema">
+          <h3>Tema claro y oscuro</h3>
+          <p>Interfaz cómoda de día y de noche, con las medidas en un solo sitio para ajustar sin romper nada.</p>
+        </article>
+
+      </div>
+      <button class="feature-toggle" id="features-toggle" type="button" aria-expanded="false" aria-controls="feature-grid">
+        <span class="when-collapsed">Ver todas las funciones</span>
+        <span class="when-expanded">Ver menos</span>
+      </button>
+      <p class="filter-empty" id="filter-empty" hidden>No hay funciones en esta categoría.</p>
+    </div>
+  </section>
+
+  <!-- ── Estudios ────────────────────────────────────────────── -->
+  <section class="section studios-section" id="estudios">
+    <div class="wrap">
+      <div class="section-head split">
+        <div>
+          <p class="kicker">Un taller para cada tarea</p>
+          <h2>Cuando una función crece, se convierte en estudio.</h2>
+        </div>
+        <p class="section-sub">Ventanas completas para trabajar a fondo un tema concreto, sin salir de TrailCraft ni exportar a otro programa.</p>
+      </div>
+      <div class="studio-grid">
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-4.5-4.5L9 19"/></svg>
+          <h3>Imágenes</h3>
+          <p>Recorte, marcas, resolución, OCR y armonización de lotes.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>
+          <h3>Vídeo</h3>
+          <p>Recorta, acelera, viste, colorea, une y saca el tramo limpio.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>
+          <h3>Mesa de audio</h3>
+          <p>31 faders, compresor, panorama y vúmetros de verdad.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+          <h3>Voces</h3>
+          <p>Timbres, prueba de calidad y clonación de archivo o de voz.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M12 5v14M8 19h8"/></svg>
+          <h3>Texto artístico</h3>
+          <p>25 familias OFL, presets y cinéticas. Sin pelearte con el kerning.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+          <h3>Ondas</h3>
+          <p>Genera, mide y escucha. Osciloscopio y espectrógrafo incluidos.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>
+          <h3>Instrumental</h3>
+          <p>Guitarra por DI en directo, cadena viva y pedalera completa.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/></svg>
+          <h3>Doblaje</h3>
+          <p>Detecta hablantes, reparte timbres y crea las escenas.</p>
+        </article>
+        <article class="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="m12 8 4 2.3v4.4L12 17l-4-2.3v-4.4z"/></svg>
+          <h3>Iconos</h3>
+          <p>Dibuja, ajusta y exporta el icono que te falta.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Ayuda ───────────────────────────────────────────────── -->
+  <section class="section help-section" id="ayuda">
+    <div class="wrap">
+      <div class="section-head split">
+        <div>
+          <p class="kicker">Ayuda</p>
+          <h2>El manual primero. Los vídeos, en su lista.</h2>
+        </div>
+        <p class="section-sub">El manual cubre el flujo completo, los atajos y los detalles que no caben en un vídeo. La lista de YouTube reúne las demos reales; no hay episodios vacíos.</p>
+      </div>
+      <div class="help-grid">
+        <article class="help-card">
+          <span class="help-tag">Documentación</span>
+          <h3>Manual de usuario</h3>
+          <p>Veinte capítulos y un apéndice técnico de audio. La referencia para resolver dudas sin salir de la página.</p>
+          <a class="btn btn-ghost" href="ayuda/manual_usuario.html">Abrir el manual</a>
+        </article>
+        <article class="help-card">
+          <span class="help-tag">YouTube</span>
+          <h3>Lista de TrailCraft</h3>
+          <p>Demos, trucos y vídeos hechos con la app. La lista solo contiene material de TrailCraft; el canal tiene el resto.</p>
+          <a class="btn btn-ghost" data-link="youtubeList" href="#" rel="noopener">Ver la lista en YouTube</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Requisitos y descarga ───────────────────────────────── -->
+  <section class="section download-section" id="descargar">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Descarga</p>
+        <h2>Tráetelo a tu equipo. Tarda menos que un café.</h2>
+      </div>
+      <div class="req-grid">
+        <article class="req">
+          <h3>Windows 10 u 11</h3>
+          <p>64 bits. Se descomprime y se ejecuta: sin instalador ni permisos de administrador.</p>
+        </article>
+        <article class="req">
+          <h3>Sin GPU dedicada</h3>
+          <p>Funciona en CPU. Con gráfica, el previo y el render van más sueltos, pero no es obligatorio.</p>
+        </article>
+        <article class="req">
+          <h3>Instalación base</h3>
+          <p>El ZIP incluye FFmpeg LGPL; el tamaño exacto está en la ficha de la release. Los modelos de voz u OCR se instalan solo si los quieres.</p>
+        </article>
+        <article class="req">
+          <h3>Internet, solo si tú quieres</h3>
+          <p>Para instalar dependencias o usar voces en la nube. Para trabajar, no hace falta.</p>
+        </article>
+      </div>
+
+      <div class="download-panel">
+        <div class="download-copy">
+          <p class="kicker">Descarga</p>
+          <h3>Gratis para usar y para tus vídeos.</h3>
+          <p>Descarga, prueba y cuéntame qué se rompe. Si algo no encaja, abre una incidencia o escríbeme en el canal.</p>
+          <div class="download-actions">
+            <a class="btn btn-primary btn-lg" data-link="download" href="#">Descargar para Windows</a>
+            <a class="btn btn-ghost btn-lg" href="ayuda/manual_usuario.html">Leer el manual</a>
+          </div>
+        </div>
+        <div class="download-facts">
+          <dl>
+            <div><dt>Versión</dt><dd id="dl-version">En la ficha de la release</dd></div>
+            <div><dt>Tamaño</dt><dd id="dl-size">En la ficha de la release</dd></div>
+            <div><dt>SHA-256</dt><dd><code id="dl-sha">En la ficha de la release</code><button class="copy-btn" id="copy-sha" type="button" aria-label="Copiar SHA-256">Copiar</button></dd></div>
+            <div><dt>Formato</dt><dd>Carpeta portable (.zip)</dd></div>
+          </dl>
+          <p class="smart-note">Windows puede avisar de “editor desconocido”: el ejecutable no está firmado con un certificado comercial. Cada entrega publica su SHA-256 para que compruebes lo que descargas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Feedback ────────────────────────────────────────────── -->
+  <section class="section feedback-section" id="feedback">
+    <div class="wrap feedback-inner">
+      <div class="feedback-copy">
+        <p class="kicker">Esto se construye entre todos</p>
+        <h2>No hay telemetría. Si algo falla, no me entero hasta que me lo cuentas.</h2>
+        <p>TrailCraft no incluye telemetría ni analítica. Eso está muy bien para tu privacidad y muy mal para enterarme de los fallos. Así que el canal eres tú: una incidencia en GitHub o un comentario en YouTube.</p>
+        <div class="feedback-actions">
+          <a class="btn btn-primary" data-link="feedback" href="#">Contar un problema</a>
+          <a class="btn btn-ghost" data-link="github" href="#" rel="noopener">Issues en GitHub</a>
+          <a class="btn btn-ghost" data-link="youtube" href="#" rel="noopener">Comentarios del canal</a>
+        </div>
+      </div>
+      <div class="feedback-card">
+        <h3>Un buen informe ahorra tres preguntas</h3>
+        <ul class="checklist">
+          <li>Versión de TrailCraft y de Windows</li>
+          <li>Qué hacías justo antes del fallo</li>
+          <li>Qué esperabas y qué pasó</li>
+          <li>El registro y, si se puede, una captura</li>
+        </ul>
+        <p class="feedback-foot">Con esos cuatro datos se puede arreglar casi cualquier cosa. Sin ellos, toca adivinar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Preguntas ───────────────────────────────────────────── -->
+  <section class="section faq-section" id="preguntas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Preguntas frecuentes</p>
+        <h2>Lo que se suele preguntar antes de descargar.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>¿Es gratis de verdad?</summary>
+          <p>Sí. Sin cuenta, sin suscripción y sin límite de proyectos. El ejecutable se entrega gratis y las actualizaciones también. «Gratis» se refiere al precio: el código no se publica y el programa no es de código abierto.</p>
+        </details>
+        <details>
+          <summary>¿Sube mis archivos a algún sitio?</summary>
+          <p>No se suben para montar ni exportar: imágenes, clips y proyectos se procesan en tu ordenador. Las únicas conexiones son las que tú pidas: instalar dependencias, descargar un modelo, comprobar actualizaciones o usar una voz en la nube, que envía el texto a su proveedor.</p>
+        </details>
+        <details>
+          <summary>¿Necesito internet para trabajar?</summary>
+          <p>No. Solo para instalar componentes la primera vez o para las voces que no son locales. El resto funciona con el cable desenchufado.</p>
+        </details>
+        <details>
+          <summary>¿Puedo usar los vídeos comercialmente?</summary>
+          <p>Los vídeos que crees son tuyos. Las condiciones de uso del programa están en la ficha de descarga, junto a los avisos de las bibliotecas de terceros.</p>
+        </details>
+        <details>
+          <summary>¿Por qué Windows avisa al abrirlo?</summary>
+          <p>Porque el ejecutable no está firmado con un certificado comercial, que es de pago. Para compensar, cada entrega publica su SHA-256 para que compruebes el archivo.</p>
+        </details>
+        <details>
+          <summary>¿Dónde está el código?</summary>
+          <p>No se publica por ahora. Es un proyecto personal que estoy abriendo al público, y prefiero ordenar el taller antes de enseñarlo. Lo que sí hay son las notas de cada versión, los avisos de terceros y un sitio directo donde reportar.</p>
+        </details>
+        <details>
+          <summary>¿Funciona sin tarjeta gráfica?</summary>
+          <p>Sí, en CPU. Con una gráfica compatible el previo y el render van más rápidos, pero la app no deja de funcionar sin ella.</p>
+        </details>
+        <details>
+          <summary>¿Puedo mover un proyecto a otro ordenador?</summary>
+          <p>Sí. Cada proyecto es una carpeta autocontenida con sus imágenes, clips y voces. Se copia entera y se abre en el otro equipo.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <img src="assets/owl.png" alt="" width="36" height="32">
+        <span>TrailCraft</span>
+      </a>
+      <p>Hecho en casa, para gente que cuenta cosas.</p>
+      <p class="footer-fine">Sin cookies, sin analítica, sin rastreadores. Esta web no te mide.</p>
+    </div>
+    <nav class="footer-col" aria-label="Producto">
+      <h4>Producto</h4>
+      <a href="#que-es">Qué es</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#estudios">Estudios</a>
+      <a href="#ayuda">Ayuda</a>
+      <a href="ayuda/manual_usuario.html">Manual</a>
+      <a href="#descargar">Descarga</a>
+    </nav>
+    <nav class="footer-col" aria-label="Comunidad">
+      <h4>Comunidad</h4>
+      <a data-link="youtubeList" href="#" rel="noopener">Lista de TrailCraft</a>
+      <a data-link="youtube" href="#" rel="noopener">Canal de YouTube</a>
+      <a data-link="github" href="#" rel="noopener">GitHub</a>
+      <a href="#feedback">Reportar un bug</a>
+    </nav>
+    <nav class="footer-col" aria-label="Legal">
+      <h4>Legal</h4>
+      <a data-link="license" href="#">Licencia</a>
+      <a data-link="privacy" href="#">Privacidad</a>
+      <a data-link="notices" href="#">Terceros y licencias</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Greg Barpa. TrailCraft y su logo son marca de su autor.</p>
+    <p>Windows es una marca de Microsoft Corporation.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TrailCraft",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "description": "Editor de vídeo de escritorio para Windows que reúne voz, imágenes, clips, subtítulos, música, color y entregas. El material y el render se quedan en tu equipo; las voces en la nube son opcionales.",
+  "url": "https://GregBarpa.github.io/trailcraft/",
+  "downloadUrl": "https://github.com/GregBarpa/trailcraft/releases/latest",
+  "license": "https://github.com/GregBarpa/trailcraft/blob/main/LICENSE",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Person", "name": "Greg Barpa" }
+}
+</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

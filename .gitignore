@@ -1,0 +1,16 @@
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Entregas y paquetes grandes: van a Releases, no al repositorio
+entrega/
+*.zip
+*.7z
+*.part[0-9]*
+*.sha256

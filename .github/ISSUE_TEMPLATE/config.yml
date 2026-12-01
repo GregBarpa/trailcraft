@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Seguridad
+    url: https://github.com/GregBarpa/trailcraft/security/policy
+    about: No publiques vulnerabilidades en una incidencia; usa el reporte privado.
+  - name: Web y manual
+    url: https://GregBarpa.github.io/trailcraft/
+    about: Manual de usuario, descarga y preguntas frecuentes.
