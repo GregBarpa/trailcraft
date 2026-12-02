@@ -40,6 +40,7 @@ Las instrucciones completas están en `utilidades/LEEME.txt` y en la página de 
 
 1. Manual de usuario: https://GregBarpa.github.io/trailcraft/ayuda/manual_usuario.html
 2. Web del proyecto: https://GregBarpa.github.io/trailcraft/
+3. Lista de videos de ayuda: https://www.youtube.com/playlist?list=PLUmHLEphvAJY
 
 ## Privacidad y datos
 
