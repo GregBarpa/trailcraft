@@ -18,9 +18,10 @@
 ## Descarga e instalación
 
 1. Entra en **[Releases](https://github.com/GregBarpa/trailcraft/releases/latest)** y descarga `TrailCraft-<versión>-windows-x64.zip`.
-2. Descomprime el ZIP **completo** en una carpeta propia; no saques solo el ejecutable.
+2. Descomprime el ZIP **completo** en la carpeta que elijas. Se creará una carpeta `TrailCraft` con el programa, sus recursos y la documentación; no saques el ejecutable de ella.
 3. Abre `TrailCraft.exe`. En el primer arranque el programa prepara sus carpetas de datos.
-4. Si Windows muestra el aviso de SmartScreen, es porque la aplicación no está firmada con un certificado comercial; usa «Más información → Ejecutar de todas formas» solo si has descargado el archivo de la página oficial de Releases.
+4. Todo lo específico del usuario (proyectos, preferencias, temporales, registros y papelera) queda en `_usuario`, dentro de la carpeta `TrailCraft`. Instalar una release nueva no toca `_usuario`: solo actualiza el programa y sus recursos.
+5. Si Windows muestra el aviso de SmartScreen, es porque la aplicación no está firmada con un certificado comercial; usa «Más información → Ejecutar de todas formas» solo si has descargado el archivo de la página oficial de Releases.
 
 **Requisitos:** Windows 10 u 11 de 64 bits. La instalación base funciona sin conexión. Algunas voces en la nube y las descargas opcionales de modelos requieren internet.
 

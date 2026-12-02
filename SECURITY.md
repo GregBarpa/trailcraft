@@ -8,7 +8,7 @@ Se atiende la última versión publicada en la página de Releases. Si usas una 
 
 1. **No abras una incidencia pública** para problemas de seguridad.
 2. Usa el reporte privado de vulnerabilidades del repositorio (pestaña Security → Report a vulnerability) si está disponible.
-3. Si no está disponible, escribe a gbpvarios@gmail.com con el asunto «Seguridad TrailCraft».
+3. Si no está disponible, escribe a visoitr@gmail.com con el asunto «Seguridad TrailCraft».
 
 Incluye, si puedes:
 

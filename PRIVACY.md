@@ -2,7 +2,7 @@
 
 Última actualización: 2026.
 
-Titular y contacto: Greg Barpa — gbpvarios@gmail.com
+Titular y contacto: Greg Barpa — visoitr@gmail.com
 
 ## 1. Resumen
 
@@ -54,7 +54,7 @@ El programa no está dirigido a menores y no recoge datos personales de forma co
 
 ## 8. Derechos
 
-Como los datos se quedan en tu equipo, puedes acceder a ellos, corregirlos y borrarlos directamente. Para cualquier duda sobre esta política, escribe a gbpvarios@gmail.com.
+Como los datos se quedan en tu equipo, puedes acceder a ellos, corregirlos y borrarlos directamente. Para cualquier duda sobre esta política, escribe a visoitr@gmail.com.
 
 ## 9. Cambios
 
