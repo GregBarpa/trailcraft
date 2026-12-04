@@ -14,9 +14,9 @@ const CONFIG = {
   privacy: "https://github.com/GregBarpa/trailcraft/blob/main/PRIVACY.md",
   notices: "https://github.com/GregBarpa/trailcraft/blob/main/THIRD_PARTY_NOTICES.md",
   // Datos de la entrega: se actualizan al publicar (ver RELEASING.md).
-  version: "1.0.3",
+  version: "1.0.4",
   size: "337,8 MB",
-  sha256: "C588C2BD5E7451D994DE465AD4818A400E52052D68E2AAF5D227807486803809"
+  sha256: "A7C69B8A0002FF416C5661C45D2610E01F79B2A88CBCDA887853EEC68AC795A7"
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);

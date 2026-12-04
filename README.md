@@ -29,12 +29,12 @@
 
 El paquete `TrailCraft-deps.zip` incluye los componentes libres que se pueden instalar sin conexión (motor de vídeo, transcripción, fuentes, voces locales y otros extras). Por su tamaño, viaja **partido** en la misma página de Releases:
 
-1. Descarga todas las partes (`TrailCraft-deps.zip.part1` y `.part2`) y el archivo de suma.
-2. Guarda las partes en una misma carpeta y ejecuta [`utilidades/unir-dependencias.bat`](utilidades/unir-dependencias.bat), o únelas en orden.
-3. Comprueba el SHA-256 antes de usar el ZIP resultante.
-4. Instálalo desde el menú de mantenimiento del programa.
+1. Descarga todas las partes (`TrailCraft-deps.zip.part1`, `.part2`…) y el archivo de suma.
+2. Guarda las partes y la suma en una misma carpeta.
+3. Abre TrailCraft y entra en **Mantenimiento → Unir dependencias**. Elige una parte: el programa localiza las demás, reconstruye el ZIP y comprueba el SHA-256.
+4. Instálalo desde **Mantenimiento → Instalar dependencias desde el ZIP**.
 
-Las instrucciones completas están en `utilidades/LEEME.txt` y en la página de la release correspondiente.
+Las instrucciones completas están en la página de la release correspondiente.
 
 ## Documentación
 
